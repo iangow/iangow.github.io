@@ -164,18 +164,11 @@
     .software-cols {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 1.5rem;
+      gap: 0.8rem;
     }
-    .lang-head {
-      font-size: 0.78rem;
-      font-weight: 700;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--text-muted);
-      margin-bottom: 0.7rem;
-    }
-    .pkg-list { display: grid; gap: 0.6rem; }
     .pkg {
+      display: flex;
+      flex-direction: column;
       background: var(--bg-alt);
       border: 1px solid var(--border);
       border-radius: 6px;
@@ -185,7 +178,7 @@
     .pkg-name a { color: var(--text); }
     .pkg-name a:hover { color: var(--accent-light); text-decoration: none; }
     .pkg-desc { font-size: 0.8rem; color: var(--text-muted); margin-bottom: 0.35rem; }
-    .pkg-links { display: flex; gap: 0.6rem; font-size: 0.78rem; }
+    .pkg-links { margin-top: auto; display: flex; gap: 0.6rem; font-size: 0.78rem; }
     .pkg-links a {
       background: var(--bg);
       border: 1px solid var(--border);
@@ -323,96 +316,58 @@
   <section id="software">
     <h2>Open-Source Software</h2>
     <div class="software-cols">
-
-      <div class="software-group">
-        <div class="lang-head">R Packages</div>
-        <div class="pkg-list">
-          <div class="pkg">
-            <div class="pkg-name"><a href="https://iangow.github.io/db2pqr/" target="_blank" rel="noopener">db2pq</a></div>
-            <div class="pkg-desc">Convert database tables to Parquet files</div>
-            <div class="pkg-links">
-              <a href="https://cran.r-project.org/web/packages/db2pq/" target="_blank" rel="noopener">CRAN</a>
-              <a href="https://iangow.github.io/db2pqr/" target="_blank" rel="noopener">Docs</a>
-            </div>
-          </div>
-          <div class="pkg">
-            <div class="pkg-name"><a href="https://iangow.github.io/dera_pq/" target="_blank" rel="noopener">dera.pq</a></div>
-            <div class="pkg-desc">Download SEC financial statements and notes from DERA and save them as Parquet files</div>
-            <div class="pkg-links">
-              <a href="https://iangow.github.io/dera_pq/" target="_blank" rel="noopener">Docs</a>
-            </div>
-          </div>
-          <div class="pkg">
-            <div class="pkg-name"><a href="https://iangow.github.io/farr/" target="_blank" rel="noopener">farr</a></div>
-            <div class="pkg-desc">Data and code for financial accounting research</div>
-            <div class="pkg-links">
-              <a href="https://cran.r-project.org/web/packages/farr/" target="_blank" rel="noopener">CRAN</a>
-              <a href="https://iangow.github.io/farr/" target="_blank" rel="noopener">Docs</a>
-            </div>
-          </div>
-          <div class="pkg">
-            <div class="pkg-name"><a href="https://iangow.github.io/ffiec.pq/" target="_blank" rel="noopener">ffiec.pq</a></div>
-            <div class="pkg-desc">Download quarterly FFIEC Call Reports for US banks and save them as Parquet files</div>
-            <div class="pkg-links">
-              <a href="https://iangow.github.io/ffiec.pq/" target="_blank" rel="noopener">Docs</a>
-            </div>
-          </div>
+      <div class="pkg">
+        <div class="pkg-name"><a href="https://iangow.github.io/db2pqr/" target="_blank" rel="noopener">db2pq</a></div>
+        <div class="pkg-desc">Convert database tables to Parquet files</div>
+        <div class="pkg-links">
+          <a href="https://iangow.github.io/db2pqr/" target="_blank" rel="noopener" aria-label="db2pq for R">R</a>
+          <a href="https://iangow.github.io/db2pq/" target="_blank" rel="noopener" aria-label="db2pq for Python">Python</a>
         </div>
       </div>
-
-      <div class="software-group">
-        <div class="lang-head">Python Packages</div>
-        <div class="pkg-list">
-          <div class="pkg">
-            <div class="pkg-name"><a href="https://iangow.github.io/db2pq/" target="_blank" rel="noopener">db2pq</a></div>
-            <div class="pkg-desc">Convert database tables to Parquet files</div>
-            <div class="pkg-links">
-              <a href="https://pypi.org/project/db2pq/" target="_blank" rel="noopener">PyPI</a>
-              <a href="https://iangow.github.io/db2pq/" target="_blank" rel="noopener">Docs</a>
-            </div>
-          </div>
-          <div class="pkg">
-            <div class="pkg-name"><a href="https://iangow.github.io/dera_pq/" target="_blank" rel="noopener">dera-pq</a></div>
-            <div class="pkg-desc">Download SEC financial statements and notes from DERA and save them as Parquet files</div>
-            <div class="pkg-links">
-              <a href="https://pypi.org/project/dera-pq/" target="_blank" rel="noopener">PyPI</a>
-              <a href="https://iangow.github.io/dera_pq/" target="_blank" rel="noopener">Docs</a>
-            </div>
-          </div>
-          <div class="pkg">
-            <div class="pkg-name"><a href="https://iangow.github.io/era_py/" target="_blank" rel="noopener">era_py</a></div>
-            <div class="pkg-desc">Helpers and datasets for empirical accounting research, with pandas and Polars interfaces</div>
-            <div class="pkg-links">
-              <a href="https://pypi.org/project/era-py/" target="_blank" rel="noopener">PyPI</a>
-              <a href="https://iangow.github.io/era_py/" target="_blank" rel="noopener">Docs</a>
-            </div>
-          </div>
-          <div class="pkg">
-            <div class="pkg-name"><a href="https://iangow.github.io/ffiec.pq/" target="_blank" rel="noopener">ffiec-pq</a></div>
-            <div class="pkg-desc">Download quarterly FFIEC Call Reports for US banks and save them as Parquet files</div>
-            <div class="pkg-links">
-              <a href="https://pypi.org/project/ffiec-pq/" target="_blank" rel="noopener">PyPI</a>
-              <a href="https://iangow.github.io/ffiec.pq/" target="_blank" rel="noopener">Docs</a>
-            </div>
-          </div>
-          <div class="pkg">
-            <div class="pkg-name"><a href="https://iangow.github.io/plotnine_polars/" target="_blank" rel="noopener">plotnine-polars</a></div>
-            <div class="pkg-desc">A fluent plotting API for Polars dataframes using plotnine</div>
-            <div class="pkg-links">
-              <a href="https://pypi.org/project/plotnine-polars/" target="_blank" rel="noopener">PyPI</a>
-              <a href="https://iangow.github.io/plotnine_polars/" target="_blank" rel="noopener">Docs</a>
-            </div>
-          </div>
-          <div class="pkg">
-            <div class="pkg-name"><a href="https://pypi.org/project/wrds2pg/" target="_blank" rel="noopener">wrds2pg</a></div>
-            <div class="pkg-desc">Convert WRDS SAS data to PostgreSQL, Parquet, or CSV</div>
-            <div class="pkg-links">
-              <a href="https://pypi.org/project/wrds2pg/" target="_blank" rel="noopener">PyPI</a>
-            </div>
-          </div>
+      <div class="pkg">
+        <div class="pkg-name"><a href="https://iangow.github.io/dera_pq/" target="_blank" rel="noopener">dera.pq</a></div>
+        <div class="pkg-desc">Download SEC financial statements and notes from DERA and save them as Parquet files</div>
+        <div class="pkg-links">
+          <a href="https://iangow.github.io/dera_pq/reference/" target="_blank" rel="noopener" aria-label="dera.pq for R">R</a>
+          <a href="https://iangow.github.io/dera_pq/python/" target="_blank" rel="noopener" aria-label="dera.pq for Python">Python</a>
         </div>
       </div>
-
+      <div class="pkg">
+        <div class="pkg-name"><a href="https://iangow.github.io/era_py/" target="_blank" rel="noopener">era_py</a></div>
+        <div class="pkg-desc">Helpers and datasets for empirical accounting research, with pandas and Polars interfaces</div>
+        <div class="pkg-links">
+          <a href="https://iangow.github.io/era_py/" target="_blank" rel="noopener" aria-label="era_py for Python">Python</a>
+        </div>
+      </div>
+      <div class="pkg">
+        <div class="pkg-name"><a href="https://iangow.github.io/farr/" target="_blank" rel="noopener">farr</a></div>
+        <div class="pkg-desc">Data and code for financial accounting research</div>
+        <div class="pkg-links">
+          <a href="https://iangow.github.io/farr/" target="_blank" rel="noopener" aria-label="farr for R">R</a>
+        </div>
+      </div>
+      <div class="pkg">
+        <div class="pkg-name"><a href="https://iangow.github.io/ffiec.pq/" target="_blank" rel="noopener">ffiec.pq</a></div>
+        <div class="pkg-desc">Download quarterly FFIEC Call Reports for US banks and save them as Parquet files</div>
+        <div class="pkg-links">
+          <a href="https://iangow.github.io/ffiec.pq/reference/" target="_blank" rel="noopener" aria-label="ffiec.pq for R">R</a>
+          <a href="https://iangow.github.io/ffiec.pq/python/" target="_blank" rel="noopener" aria-label="ffiec.pq for Python">Python</a>
+        </div>
+      </div>
+      <div class="pkg">
+        <div class="pkg-name"><a href="https://iangow.github.io/plotnine_polars/" target="_blank" rel="noopener">plotnine-polars</a></div>
+        <div class="pkg-desc">A fluent plotting API for Polars dataframes using plotnine</div>
+        <div class="pkg-links">
+          <a href="https://iangow.github.io/plotnine_polars/" target="_blank" rel="noopener" aria-label="plotnine-polars for Python">Python</a>
+        </div>
+      </div>
+      <div class="pkg">
+        <div class="pkg-name"><a href="https://pypi.org/project/wrds2pg/" target="_blank" rel="noopener">wrds2pg</a></div>
+        <div class="pkg-desc">Convert WRDS SAS data to PostgreSQL, Parquet, or CSV</div>
+        <div class="pkg-links">
+          <a href="https://pypi.org/project/wrds2pg/" target="_blank" rel="noopener" aria-label="wrds2pg for Python">Python</a>
+        </div>
+      </div>
     </div>
   </section>
 
