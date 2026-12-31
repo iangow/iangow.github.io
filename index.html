@@ -119,6 +119,8 @@
       border-radius: 6px;
       padding: 0.65rem 0.9rem;
     }
+    a.skill-item:hover, a.skill-item:focus-visible { border-color: var(--accent-light); text-decoration: none; }
+    a.skill-item:hover strong, a.skill-item:focus-visible strong { text-decoration: underline; }
     .skill-item strong { display: block; font-size: 0.88rem; margin-bottom: 0.15rem; }
     .skill-item span { font-size: 0.82rem; color: var(--text-muted); }
 
@@ -279,10 +281,10 @@
         <strong>Data Science &amp; Modelling</strong>
         <span>R, Python, SQL; causal inference, statistical modelling, authored CRAN and PyPI packages</span>
       </div>
-      <div class="skill-item">
+      <a href="papers.html" class="skill-item">
         <strong>Academic Research</strong>
         <span>Corporate governance, capital markets, and empirical methodology published in leading journals</span>
-      </div>
+      </a>
       <div class="skill-item">
         <strong><a href="media.html" style="color:inherit;">Communication</a></strong>
         <span>Author of two books, opinion pieces, and practitioner articles; television, radio, and podcast appearances</span>
@@ -411,6 +413,17 @@
 
   <section id="experience">
     <h2>Professional Experience</h2>
+
+    <div class="job">
+      <div class="job-header">
+        <span class="job-org">Mercor</span>
+        <span class="job-period">June 2026 – present</span>
+      </div>
+      <div class="job-title">Contractor</div>
+      <ul>
+        <li>Finance-related and other work supporting AI model training.</li>
+      </ul>
+    </div>
 
     <div class="job">
       <div class="job-header">
