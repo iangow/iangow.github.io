@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Published Papers | Ian D. Gow</title>
+  <style>
+    :root {
+      --bg:           #ffffff;
+      --bg-alt:       #f4f6f8;
+      --text:         #1c1c2e;
+      --text-muted:   #566375;
+      --accent:       #1a4f82;
+      --accent-light: #2878c3;
+      --border:       #d0d5dd;
+    }
+    [data-theme="dark"] {
+      --bg:           #0f1117;
+      --bg-alt:       #1a1f2e;
+      --text:         #e2e8f0;
+      --text-muted:   #94a3b8;
+      --accent:       #60a5fa;
+      --accent-light: #93c5fd;
+      --border:       #2d3748;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      transition: background 0.25s, color 0.25s;
+    }
+
+    a { color: var(--accent-light); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* ── Layout ── */
+    .page {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem 4rem;
+    }
+
+    /* ── Theme toggle ── */
+    #theme-toggle {
+      position: fixed;
+      top: 1rem;
+      right: 1rem;
+      background: var(--bg-alt);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      padding: 0.3rem 0.9rem;
+      border-radius: 20px;
+      cursor: pointer;
+      font-size: 0.8rem;
+      font-family: inherit;
+      transition: border-color 0.2s, color 0.2s;
+      z-index: 100;
+    }
+    #theme-toggle:hover {
+      border-color: var(--accent-light);
+      color: var(--accent-light);
+    }
+
+    nav { font-size: .9rem; padding-right: 6rem; }
+    h1 { color: var(--accent); line-height: 1.2; margin: 1.25rem 0 .4rem; }
+    header { border-bottom: 2px solid var(--accent); padding-bottom: 1.2rem; }
+    article { display:grid; grid-template-columns: 4rem 1fr; padding: 1.1rem 0; border-bottom: 1px solid var(--border); }
+    h2 { font-size: 1.05rem; line-height: 1.45; }
+    time { font-weight: 600; color: var(--accent); }
+    article p { font-size: .92rem; color: var(--text-muted); margin-top: .2rem; }
+    @media (max-width: 520px) { article { display:block; } }
+    @media print { nav, button { display:none; } article { break-inside:avoid; } }
+  </style>
+</head>
+<body>
+<button id="theme-toggle">Dark mode</button>
+<main class="page">
+  <header>
+    <nav><a href="index.html#skills">&larr; Ian D. Gow</a></nav>
+    <h1>Published Papers</h1>
+    <p>Journal articles by Ian D. Gow &middot; <a href="https://scholar.google.com/citations?user=65ZkVsUAAAAJ">Google Scholar</a> &middot; <a href="https://orcid.org/0000-0002-6243-8409">ORCID</a></p>
+  </header>
+  <article>
+    <time datetime="2023">2023</time>
+    <div>
+      <h2><a href="https://doi.org/10.1016/j.jcorpfin.2023.102487">Board Diversity and Shareholder Voting</a></h2>
+      <p><em>Journal of Corporate Finance</em> &middot; With David F. Larcker and Edward M. Watts</p>
+    </div>
+  </article>
+  <article>
+    <time datetime="2023">2023</time>
+    <div>
+      <h2><a href="https://doi.org/10.1515/ael-2022-0111">The Elephant in the Room: p-hacking and Accounting Research</a></h2>
+      <p><em>Accounting, Economics, and Law: A Convivium</em></p>
+    </div>
+  </article>
+  <article>
+    <time datetime="2023">2023</time>
+    <div>
+      <h2><a href="https://doi.org/10.1007/s11142-023-09767-8">Activist Directors: Determinants and Consequences</a></h2>
+      <p><em>Review of Accounting Studies</em> &middot; With Sa-Pyung Sean Shin and Suraj Srinivasan</p>
+    </div>
+  </article>
+  <article>
+    <time datetime="2021">2021</time>
+    <div>
+      <h2><a href="https://doi.org/10.1111/1475-679X.12371">Non-Answers During Conference Calls</a></h2>
+      <p><em>Journal of Accounting Research</em> &middot; With David F. Larcker and Anastasia A. Zakolyukina</p>
+    </div>
+  </article>
+  <article>
+    <time datetime="2018">2018</time>
+    <div>
+      <h2><a href="https://doi.org/10.1016/j.jacceco.2018.08.009">Managing Reputation: Evidence from Biographies of Corporate Directors</a></h2>
+      <p><em>Journal of Accounting and Economics</em> &middot; With Aida Simunic Wahid and Gwen Yu</p>
+    </div>
+  </article>
+  <article>
+    <time datetime="2018">2018</time>
+    <div>
+      <h2><a href="https://doi.org/10.1111/1475-679X.12179">Linguistic Complexity in Firm Disclosures: Obfuscation or Information?</a></h2>
+      <p><em>Journal of Accounting Research</em> &middot; With Brian J. Bushee and Daniel J. Taylor</p>
+    </div>
+  </article>
+  <article>
+    <time datetime="2016">2016</time>
+    <div>
+      <h2><a href="https://doi.org/10.1111/1475-679X.12116">Causal Inference in Accounting Research</a></h2>
+      <p><em>Journal of Accounting Research</em> &middot; With David F. Larcker and Peter C. Reiss</p>
+    </div>
+  </article>
+  <article>
+    <time datetime="2013">2013</time>
+    <div>
+      <h2><a href="https://doi.org/10.1111/1475-679X.12023">The Efficacy of Shareholder Voting: Evidence from Equity Compensation Plans</a></h2>
+      <p><em>Journal of Accounting Research</em> &middot; With Christopher S. Armstrong and David F. Larcker</p>
+    </div>
+  </article>
+  <article>
+    <time datetime="2012">2012</time>
+    <div>
+      <h2><a href="https://doi.org/10.1007/s11142-012-9192-9">Why Do Pro Forma and Street Earnings Not Reflect Changes in GAAP? Evidence from SFAS 123R</a></h2>
+      <p><em>Review of Accounting Studies</em> &middot; With Mary E. Barth and Daniel J. Taylor</p>
+    </div>
+  </article>
+  <article>
+    <time datetime="2010">2010</time>
+    <div>
+      <h2><a href="https://doi.org/10.1016/j.jfineco.2010.06.005">Rating the Ratings: How Good Are Commercial Governance Ratings?</a></h2>
+      <p><em>Journal of Financial Economics</em> &middot; With Robert M. Daines and David F. Larcker</p>
+    </div>
+  </article>
+  <article>
+    <time datetime="2010">2010</time>
+    <div>
+      <h2><a href="https://doi.org/10.2308/accr.2010.85.2.483">Correcting for Cross-Sectional and Time-Series Dependence in Accounting Research</a></h2>
+      <p><em>The Accounting Review</em> &middot; With Gaizka Ormazabal and Daniel J. Taylor</p>
+    </div>
+  </article>
+  <article>
+    <time datetime="2001">2001</time>
+    <div>
+      <h2><a href="https://doi.org/10.1111/j.1745-6622.2001.tb00427.x">EVA in the E&amp;P Industry: The Case of Nuevo Energy</a></h2>
+      <p><em>Journal of Applied Corporate Finance</em> &middot; With John L. McCormack</p>
+    </div>
+  </article>
+</main>
+<script>
+  const toggle = document.getElementById('theme-toggle');
+  const html = document.documentElement;
+
+  function setTheme(theme) {
+    html.setAttribute('data-theme', theme);
+    toggle.textContent = theme === 'dark' ? 'Light mode' : 'Dark mode';
+    localStorage.setItem('theme', theme);
+  }
+
+  const saved = localStorage.getItem('theme')
+    || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  setTheme(saved);
+
+  toggle.addEventListener('click', () => {
+    setTheme(html.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+  });
+</script>
+
+</body>
+</html>
